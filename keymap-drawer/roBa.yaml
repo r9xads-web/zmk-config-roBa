@@ -17,33 +17,33 @@ layers:
   - F
   - G
   - Sft+Gui+S
-  - Sft+;
+  - ;
   - H
   - J
   - K
   - L
-  - '-'
+  - {t: '-', h: FUNCTION}
   - {t: Z, h: LEFT GUI}
   - {t: X, h: LEFT ALT}
   - {t: C, h: LEFT CONTROL}
   - {t: V, h: LEFT SHIFT}
   - B
-  - LANG2
-  - LANG1
+  - TAB
+  - '"'
   - N
   - {t: M, h: LEFT SHIFT}
   - {t: ',', h: LEFT CONTROL}
   - {t: ., h: LEFT ALT}
   - {t: DELETE, h: LEFT GUI}
-  - ESC
-  - '!'
-  - '?'
-  - LEFT CONTROL
+  - LEFT SHIFT
+  - LEFT ALT
+  - LEFT GUI
+  - {t: LANG2, h: LEFT CONTROL}
   - {t: SPACE, h: NUM}
-  - {t: '&to_layer_0 TAB', h: ARROW}
-  - {t: BACKSPACE, h: LEFT SHIFT}
-  - {t: ENTER, h: FUNCTION}
-  - {t: LANG1, h: '6'}
+  - {t: '&to_layer_0 LANG1', h: ARROW}
+  - BACKSPACE
+  - {t: ENTER, h: LEFT SHIFT}
+  - {t: Sft+Gui+S, h: '6'}
   FUNCTION:
   - F1
   - F2
@@ -66,27 +66,27 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - DELETE
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   NUM:
   - '1'
