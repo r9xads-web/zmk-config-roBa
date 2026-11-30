@@ -204,10 +204,10 @@
 
         default_layer {
             bindings = <
-&kp Q           &kp W           &kp E               &kp R             &kp T                                                       &kp Y                 &kp U             &lt 5 I                 &kp O             &kp P
-&kp A           &kp S           &kp D               &kp F             &kp G        &kp LS(LG(S))               &kp SEMICOLON      &kp H                 &kp J             &kp K                   &kp L             &kp MINUS
-&mt LEFT_GUI Z  &mt LEFT_ALT X  &mt LEFT_CONTROL C  &mt LEFT_SHIFT V  &kp B        &kp TAB                     &kp DOUBLE_QUOTES  &kp N                 &mt LEFT_SHIFT M  &mt LEFT_CONTROL COMMA  &mt LEFT_ALT DOT  &mt LEFT_GUI DELETE
-&kp LEFT_SHIFT  &kp LEFT_ALT    &kp LEFT_GUI        &lt 1 LANG2       &lt 2 SPACE  &lt_to_layer_0 3 LANG1      &kp BACKSPACE      &mt LEFT_SHIFT ENTER                                                              &lt (6) LS(LG(S))
+&kp Q           &kp W           &kp E               &kp R                   &kp T                                                       &kp Y                 &kp U             &lt 5 I                 &kp O             &kp P
+&kp A           &kp S           &kp D               &kp F                   &kp G        &kp LS(LG(S))               &kp SEMICOLON      &kp H                 &kp J             &kp K                   &kp L             &lt 1 MINUS
+&mt LEFT_GUI Z  &mt LEFT_ALT X  &mt LEFT_CONTROL C  &mt LEFT_SHIFT V        &kp B        &kp TAB                     &kp DOUBLE_QUOTES  &kp N                 &mt LEFT_SHIFT M  &mt LEFT_CONTROL COMMA  &mt LEFT_ALT DOT  &mt LEFT_GUI DELETE
+&kp LEFT_SHIFT  &kp LEFT_ALT    &kp LEFT_GUI        &mt LEFT_CONTROL LANG2  &lt 2 SPACE  &lt_to_layer_0 3 LANG1      &kp BACKSPACE      &mt LEFT_SHIFT ENTER                                                              &lt (6) LS(LG(S))
             >;
         };
 
